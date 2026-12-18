@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Prompt enhancer",
+    "description": "Adds an Enhance button next to the composer's model selector. Click it to rewrite the current draft into a clearer, more specific prompt and put the result back into the composer. Uses the session's selected model; the original draft is replaced only when you click and the reply arrives before you change it again."
+  }
+}
